@@ -1,0 +1,1 @@
+The main file in git project
